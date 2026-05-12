@@ -1,0 +1,5 @@
+langchain-google-genai
+langgraph
+pygithub
+pydantic-settings
+python-dotenv
